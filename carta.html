@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para ti</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: 'Arial', sans-serif;
+            background-color: #fce4ec; /* Rosa claro de fondo */
+            color: #4a148c; /* Morado oscuro para el texto */
+            text-align: center;
+        }
+        .container {
+            padding: 2em;
+            border-radius: 15px;
+            background-color: #fff;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            max-width: 80%;
+            transition: transform 0.5s ease-in-out;
+        }
+        .message-content {
+            display: none;
+            margin-top: 1em;
+            font-size: 1.2em;
+        }
+        .reveal-button {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 50px;
+            background-color: #ff80ab; /* Rosa brillante para el botón */
+            color: white;
+            font-size: 1em;
+            cursor: pointer;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+            transition: background-color 0.3s ease;
+        }
+        .reveal-button:hover {
+            background-color: #ff4081; /* Rosa más oscuro al pasar el cursor */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Para la persona más especial</h1>
+        <p>Tengo algo que decirte...</p>
+        <button class="reveal-button" onclick="mostrarCarta()">Haz clic para leer</button>
+        <div id="carta-completa" class="message-content">
+            <p>Hola, mi amor. Desde que te conocí, mi vida ha cambiado por completo. Cada día a tu lado es un regalo, y quiero que sepas que te amo más de lo que las palabras pueden expresar. Gracias por ser mi compañero(a) y por llenar mis días de alegría y risas. ❤️</p>
+        </div>
+    </div>
+
+    <script>
+        function mostrarCarta() {
+            const cartaCompleta = document.getElementById('carta-completa');
+            const boton = document.querySelector('.reveal-button');
+            
+            cartaCompleta.style.display = 'block';
+            boton.style.display = 'none';
+        }
+    </script>
+
+</body>
+</html>
